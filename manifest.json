@@ -1,10 +1,11 @@
 {
-  "latest": "2.30.141",
-  "latest_version": "2.30.141",
+  "latest": "2.30.142",
+  "latest_version": "2.30.142",
   "min_compatible": "2.0.0",
   "minimum_version": "2.0.0",
   "release_date": "2026-12-02",
   "changelog": [
+    "v2.30.142: npm.html 前后端字段契约错位根修（233实测发现UI数据全0）",
     "v2.30.141: 契约修复(fmt吞错R3×2清零+R5报表路由测试补位)",
     "v2.30.140: 专线NetFlow流量分析(按专线看屏+专线报表)",
     "v2.30.139: 前端未定义CSS变量整体收口(21处/16文件) + NPM页协议支持标注",
@@ -13,8 +14,7 @@
     "feat(wizard,alert): 指标逐项勾选+Kafka详情页分组+告警恢复滞回（v2.30.136）",
     "feat(alert): 告警实例消歧+AI分析归属修复（v2.30.135）",
     "fix(contract): v2.30.133 发布后门禁缺陷收口（v2.30.134）",
-    "feat(onboarding): DB/MW 智能接入真实化+专用详情页+缺省监控策略（v2.30.133）",
-    "fix(contract): 代码契约新增违规收口——R3 吞错日志化（v2.30.132）"
+    "feat(onboarding): DB/MW 智能接入真实化+专用详情页+缺省监控策略（v2.30.133）"
   ],
   "download": {
     "url": "",
@@ -41,8 +41,30 @@
   "download_base": "https://github.com/Matthew-JJ/OpsMate-updates/releases/download",
   "changelog_url": "https://github.com/Matthew-JJ/OpsMate/releases",
   "update_repo_url": "https://github.com/Matthew-JJ/OpsMate-updates",
-  "notes": "v2.30.141: v2.30.141: 契约修复(fmt吞错R3×2清零+R5报表路由测试补位) + v2.30.140: 专线NetFlow流量分析(按专线看屏+专线报表) + v2.30.139: 前端未定义CSS变量整体收口(21处/16文件) + NPM页协议支持标注 等10项更新",
+  "notes": "v2.30.142: v2.30.142: npm.html 前后端字段契约错位根修（233实测发现UI数据全0） + v2.30.141: 契约修复(fmt吞错R3×2清零+R5报表路由测试补位) + v2.30.140: 专线NetFlow流量分析(按专线看屏+专线报表) 等10项更新",
   "versions": [
+    {
+      "version": "2.30.142",
+      "released_at": "2026-12-02T11:29:29Z",
+      "download_url": "",
+      "sha256": "",
+      "size_bytes": 0,
+      "compatible_modes": [
+        "docker"
+      ],
+      "changelog": [
+        "v2.30.142: npm.html 前后端字段契约错位根修（233实测发现UI数据全0）",
+        "v2.30.141: 契约修复(fmt吞错R3×2清零+R5报表路由测试补位)",
+        "v2.30.140: 专线NetFlow流量分析(按专线看屏+专线报表)",
+        "v2.30.139: 前端未定义CSS变量整体收口(21处/16文件) + NPM页协议支持标注",
+        "fix(frontend): 根修未定义CSS变量 --bg-card 导致弹窗/卡片透明穿透",
+        "feat(redfish-profile): 采集能力档案统一存储/统一端点 + P0-P4 改造（v2.30.137）",
+        "feat(wizard,alert): 指标逐项勾选+Kafka详情页分组+告警恢复滞回（v2.30.136）",
+        "feat(alert): 告警实例消歧+AI分析归属修复（v2.30.135）",
+        "fix(contract): v2.30.133 发布后门禁缺陷收口（v2.30.134）",
+        "feat(onboarding): DB/MW 智能接入真实化+专用详情页+缺省监控策略（v2.30.133）"
+      ]
+    },
     {
       "version": "2.30.141",
       "released_at": "2026-12-02T08:23:23Z",
@@ -6612,28 +6634,6 @@
         "fix(存储详情页): SUM_METRICS 补充标准指标名，修复使用率单实例假象",
         "fix(storage): 华为存储详情页容量/使用率全池聚合修复（v2.23.26）",
         "fix(存储详情页): 6问题修复 v2.23.24"
-      ]
-    },
-    {
-      "version": "2.23.33",
-      "released_at": "2026-08-28T13:11:26Z",
-      "download_url": "",
-      "sha256": "",
-      "size_bytes": 0,
-      "compatible_modes": [
-        "docker"
-      ],
-      "changelog": [
-        "fix: alerts.html 补齐 tab-content 显隐 CSS，修复 4 个 Tab 点击后内容堆叠而非切换 (v2.23.33)",
-        "fix: 修复告警页面 alerts.html 抑制规则操作列 onclick 拼接语法错误 (v2.23.32)",
-        "修复 Dell SC3020 可用容量显示为单盘值问题",
-        "fix(存储详情页): 补 diskCountVal/totalGB 定义，修复存储池Tab磁盘总数行 ReferenceError 整块空白(v2.23.30)",
-        "fix(存储详情页): 磁盘总数兜底竞态修复（全局缓存+延时重试）",
-        "fix(存储详情页): 存储池Tab顶部全池汇总优先 + 磁盘总数components兜底",
-        "fix(存储详情页): SUM_METRICS 补充标准指标名，修复使用率单实例假象",
-        "fix(storage): 华为存储详情页容量/使用率全池聚合修复（v2.23.26）",
-        "fix(存储详情页): 6问题修复 v2.23.24",
-        "v2.23.23: 存储详情页修复 - 华为可用空间单位换算+legacy指标兼容+性能Tab占位+Dell指标补齐"
       ]
     }
   ],
