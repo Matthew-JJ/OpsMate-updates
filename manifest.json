@@ -1,10 +1,11 @@
 {
-  "latest": "2.30.157",
-  "latest_version": "2.30.157",
+  "latest": "2.30.158",
+  "latest_version": "2.30.158",
   "min_compatible": "2.0.0",
   "minimum_version": "2.0.0",
-  "release_date": "2026-12-07",
+  "release_date": "2026-12-08",
   "changelog": [
+    "v2.30.158: 网络设备详情页\"定时备份配置加载失败：请求参数错误\"根修——init 时序解耦（SIPG 实测报错）",
     "v2.30.157: 热修复——凭证页表单常量/显隐函数定义丢失导致新增/编辑弹窗打不开",
     "v2.30.156: 凭证支持编辑——前端编辑入口+更新时按需失效Redfish会话/Trap USM缓存防并发冲突",
     "v2.30.155: 1a设备互斥锁全入口补挂 + 1b Redfish 403认证限流退避根治",
@@ -13,8 +14,7 @@
     "v2.30.152: 采集端解析收口（序列号/型号/厂商脏值根修 + 深信服AD指标字典）",
     "v2.30.151: 外部查询API改版收口（AMOS对接反馈驱动）",
     "v2.30.150: 文档-实现对齐整改（功能验证矩阵明显偏差收口）",
-    "﻿v2.30.149: TD备份目录形态兼容 + 备份持久化卷挂载",
-    "﻿v2.30.148: 前后端对齐+备份恢复根修（SIPG用户手册验证驱动）"
+    "﻿v2.30.149: TD备份目录形态兼容 + 备份持久化卷挂载"
   ],
   "download": {
     "url": "",
@@ -41,8 +41,30 @@
   "download_base": "https://github.com/Matthew-JJ/OpsMate-updates/releases/download",
   "changelog_url": "https://github.com/Matthew-JJ/OpsMate/releases",
   "update_repo_url": "https://github.com/Matthew-JJ/OpsMate-updates",
-  "notes": "v2.30.157: v2.30.157: 热修复——凭证页表单常量/显隐函数定义丢失导致新增/编辑弹窗打不开 + v2.30.156: 凭证支持编辑——前端编辑入口+更新时按需失效Redfish会话/Trap USM缓存防并发冲突 + v2.30.155: 1a设备互斥锁全入口补挂 + 1b Redfish 403认证限流退避根治 等10项更新",
+  "notes": "v2.30.158: v2.30.158: 网络设备详情页\"定时备份配置加载失败：请求参数错误\"根修——init 时序解耦（SIPG 实测报错） + v2.30.157: 热修复——凭证页表单常量/显隐函数定义丢失导致新增/编辑弹窗打不开 + v2.30.156: 凭证支持编辑——前端编辑入口+更新时按需失效Redfish会话/Trap USM缓存防并发冲突 等10项更新",
   "versions": [
+    {
+      "version": "2.30.158",
+      "released_at": "2026-12-08T03:00:30Z",
+      "download_url": "",
+      "sha256": "",
+      "size_bytes": 0,
+      "compatible_modes": [
+        "docker"
+      ],
+      "changelog": [
+        "v2.30.158: 网络设备详情页\"定时备份配置加载失败：请求参数错误\"根修——init 时序解耦（SIPG 实测报错）",
+        "v2.30.157: 热修复——凭证页表单常量/显隐函数定义丢失导致新增/编辑弹窗打不开",
+        "v2.30.156: 凭证支持编辑——前端编辑入口+更新时按需失效Redfish会话/Trap USM缓存防并发冲突",
+        "v2.30.155: 1a设备互斥锁全入口补挂 + 1b Redfish 403认证限流退避根治",
+        "v2.30.154: 离线判定根修——可用性与采集成功率解耦",
+        "v2.30.153: ipmitool FRU 全量块采集根修（Oracle ODA 序列号/型号缺口）",
+        "v2.30.152: 采集端解析收口（序列号/型号/厂商脏值根修 + 深信服AD指标字典）",
+        "v2.30.151: 外部查询API改版收口（AMOS对接反馈驱动）",
+        "v2.30.150: 文档-实现对齐整改（功能验证矩阵明显偏差收口）",
+        "﻿v2.30.149: TD备份目录形态兼容 + 备份持久化卷挂载"
+      ]
+    },
     {
       "version": "2.30.157",
       "released_at": "2026-12-07T13:57:32Z",
@@ -6612,28 +6634,6 @@
         "feat(collect-tasks): 采集任务编辑功能+列表刷新修复",
         "v2.23.42 采集任务管理页功能补齐：新建任务完整弹窗（任务名称/资产/协议/间隔/凭证/测试连接）+ 批量导入弹窗（IP段解析->匹配已纳管资产->批量创建采集任务），纯前端实现",
         "v2.23.41 内存插槽统计修正：FreeIPMI分支只计DIMM插槽（排除CPU1/CPU2 Memory笼统传感器）"
-      ]
-    },
-    {
-      "version": "2.23.49",
-      "released_at": "2026-09-01T10:17:50Z",
-      "download_url": "",
-      "sha256": "",
-      "size_bytes": 0,
-      "compatible_modes": [
-        "docker"
-      ],
-      "changelog": [
-        "v2.23.49 监控策略前端接入：①backend monitor_policies.py 新增 GET /monitor-policies/presets 路由（返回预设模板含完整 rules，注册在 POST 之后、GET /{policy_id} 之前，避免 presets 被当作 policy_id）；②frontend assets-detail-storage.html 新增监控策略 tab：策略列表（scope=asset 查询）、新增/编辑弹窗（编辑回填/启停/删除）、推荐模板弹窗（一键套用模板规则逐条创建 scope=asset 策略）；③layout.js buildFieldInner 支持 select 默认选中与 textarea 内容回填（编辑表单回显）",
-        "fix(metrics): 华为REST健康类value_map透传修复",
-        "v2.23.47 权限收紧+数据备份前端修复：①roles.py/auth.py 角色/用户管理改为 require_admin 仅管理员可操作（原 require_permission 存在越权风险）；②roles.html/users.html 非管理员前端隐藏新增/编辑/删除按钮并二次拦截；③backup.html 字段适配后端真实结构 type=postgresql|tdengine、size/filepath，恢复/删除改 encodeURIComponent；④backup-schedule.html 修复 schedule_type 语义错位（频率 daily/weekly/monthly），备份内容列改 include_tdengine，周几编码统一 0=周一…6=周日",
-        "v2.23.46 大屏可视化全量改造+资产筛选增强",
-        "v2.23.45 前端发布：①assets.html/cmdb.html 筛选条补搜索按钮+cmdb.html静态过滤；②design-system.css 弹窗下拉option白底深字+modal-overlay背景加深rgba(11,17,32,0.8)；③datacenter.html 上级组织下拉接入真实组织树+code字段规则提示；④organizations.html closeModal改名closeOrgModal解除同名冲突+layout.js closeModal兼容逻辑；⑤cmdb-push.html两个弹窗移入#page-content；⑥monitor.html使用模板参数顺序修正+scope切换toggle hide类；README价格表支持条款调整",
-        "v2.23.44 监控规则页面三处修复：①分类筛选tab对齐后端标准值 ②使用模板向导支持真实选择资产组/单个资产+展示规则明细，应用改走Query参数 ③预览按钮解析模板rules弹出规则明细表格",
-        "feat(collect-tasks): 采集任务编辑功能+列表刷新修复",
-        "v2.23.42 采集任务管理页功能补齐：新建任务完整弹窗（任务名称/资产/协议/间隔/凭证/测试连接）+ 批量导入弹窗（IP段解析->匹配已纳管资产->批量创建采集任务），纯前端实现",
-        "v2.23.41 内存插槽统计修正：FreeIPMI分支只计DIMM插槽（排除CPU1/CPU2 Memory笼统传感器）",
-        "v2.23.40 华为iBMC硬件信息补齐：ipmi_collector从传感器统计processor_count/memory_slot_count（FRU无CPU/内存容量兜底）+ pyghmi降级路径同步 + 前端硬件tab内存插槽渲染"
       ]
     }
   ],
