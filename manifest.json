@@ -1,20 +1,20 @@
 {
-  "latest": "2.30.179",
-  "latest_version": "2.30.179",
+  "latest": "2.30.180",
+  "latest_version": "2.30.180",
   "min_compatible": "2.0.0",
   "minimum_version": "2.0.0",
-  "release_date": "2026-12-27",
+  "release_date": "2026-12-30",
   "changelog": [
-    "chore(release): v2.30.179——版本号递增；校正 v2.30.173 遗留的目录计数旧断言（1229→1226，长期红灯）",
-    "fix(notify): 企微群机器人报文根修（markdown.content 官方格式）＋按类同修钉钉/飞书业务错误码校验（杜绝HTTP200假成功）＋HTML正文转纯文本＋4096字节截断；同步/异步同口径，回归锁 test_wechat_work_format_v230179",
-    "feat(alert-notify): 通知筛选（Boss 2026-12-24 拍板①②③）合入 Main——采集自检类一律不外发＋通知最低级别门槛可配＋采集问题tab分流；自 feature/hardware-model-center 最小范围移植，不含机型中心/Vue3/趋势接口",
-    "v2.30.173: 巡检枚举按协议分套 + 撞名治理 + 孤儿规则改名",
-    "v2.30.170: 巡检报告导出 enum_label UnboundLocalError 根修（fault_count 分支跳过海象赋值致 L151 引用未绑定变量）",
-    "v2.30.169: 巡检五缺陷根修（B1组内移除落库/B2三筛选/C1文案/C2适用类型口径/C3 AI下拉刷新）",
-    "v2.30.168: SNMP Trap PDU 标签根修 0xA7->0xA6（浪潮5280M6真实报文回归）",
-    "v2.30.167: API Key 服务凭据豁免强制改密拦截（SIPG/AMOS 403 根修）",
-    "fix(auth): API Key 服务凭据豁免强制改密拦截（SIPG/AMOS 403 根修）",
-    "v2.30.166: 四项根修+UI一致性根修（含 2.30.164 两笔本地提交，版本号递增）"
+    "chore(release): v2.30.180——版本号递增",
+    "feat(alerts): 规则有效性校验＋抑制覆盖率纳入健康度（迁移104）",
+    "fix(frontend): 规则健康度Tab接真后端——勘误T30误判（接口真实存在）",
+    "fix(frontend): 勘误告警页为真实6Tab并接真＋采集页删两Tab＋Tab字号统一13px",
+    "feat(frontend): 告警页事件/AI 分析接线＋10-采集任务页搬原型",
+    "fix(catalog): div100 迁至 source_scale（T25）＋valid_range 格式定案（T26）",
+    "feat(frontend): 资产来源筛选闭环＋03告警事件页搬原型接真后端",
+    "fix(tests): 根治测试基建 mock 污染与 atexit 噪音（T28）＋feat(snmp): 厂商级枚举值域链路（T17 基本解决）",
+    "feat(assets): 资产来源标记方案A——正字段+单点校验+6入口全赋值",
+    "feat(catalog): 欠账42条清零、基线删除、严格模式与约定门禁化落地"
   ],
   "download": {
     "url": "",
@@ -41,8 +41,30 @@
   "download_base": "https://github.com/Matthew-JJ/OpsMate-updates/releases/download",
   "changelog_url": "https://github.com/Matthew-JJ/OpsMate/releases",
   "update_repo_url": "https://github.com/Matthew-JJ/OpsMate-updates",
-  "notes": "v2.30.179: chore(release): v2.30.179——版本号递增；校正 v2.30.173 遗留的目录计数旧断言（1229→1226，长期红灯） + fix(notify): 企微群机器人报文根修（markdown.content 官方格式）＋按类同修钉钉/飞书业务错误码校验（杜绝HTTP200假成功）＋HTML正文转纯文本＋4096字节截断；同步/异步同口径，回归锁 test_wechat_work_format_v230179 + feat(alert-notify): 通知筛选（Boss 2026-12-24 拍板①②③）合入 Main——采集自检类一律不外发＋通知最低级别门槛可配＋采集问题tab分流；自 feature/hardware-model-center 最小范围移植，不含机型中心/Vue3/趋势接口 等10项更新",
+  "notes": "v2.30.180: chore(release): v2.30.180——版本号递增 + feat(alerts): 规则有效性校验＋抑制覆盖率纳入健康度（迁移104） + fix(frontend): 规则健康度Tab接真后端——勘误T30误判（接口真实存在） 等10项更新",
   "versions": [
+    {
+      "version": "2.30.180",
+      "released_at": "2026-12-30T04:47:08Z",
+      "download_url": "",
+      "sha256": "",
+      "size_bytes": 0,
+      "compatible_modes": [
+        "docker"
+      ],
+      "changelog": [
+        "chore(release): v2.30.180——版本号递增",
+        "feat(alerts): 规则有效性校验＋抑制覆盖率纳入健康度（迁移104）",
+        "fix(frontend): 规则健康度Tab接真后端——勘误T30误判（接口真实存在）",
+        "fix(frontend): 勘误告警页为真实6Tab并接真＋采集页删两Tab＋Tab字号统一13px",
+        "feat(frontend): 告警页事件/AI 分析接线＋10-采集任务页搬原型",
+        "fix(catalog): div100 迁至 source_scale（T25）＋valid_range 格式定案（T26）",
+        "feat(frontend): 资产来源筛选闭环＋03告警事件页搬原型接真后端",
+        "fix(tests): 根治测试基建 mock 污染与 atexit 噪音（T28）＋feat(snmp): 厂商级枚举值域链路（T17 基本解决）",
+        "feat(assets): 资产来源标记方案A——正字段+单点校验+6入口全赋值",
+        "feat(catalog): 欠账42条清零、基线删除、严格模式与约定门禁化落地"
+      ]
+    },
     {
       "version": "2.30.179",
       "released_at": "2026-12-27T12:26:38Z",
@@ -6612,28 +6634,6 @@
         "v2.23.56: 告警中心体验修复-模板策略命名用metric_label中文名+事件详情页修复(嵌套结构解析+补字段)+告警总数卡片( stats补total_count)+清空全部事件按钮(仅admin,POST /alerts/incidents/clear)",
         "v2.23.55: 修复资产详情MissingGreenlet500(补selectinload organization)+监控策略列表throttle为NULL导致500(改Optional)",
         "v2.23.54: 修复v2.23.53的Pydantic类属性无注解导致后端启动失败(改用ClassVar[set[str]])"
-      ]
-    },
-    {
-      "version": "2.23.62",
-      "released_at": "2026-09-02T13:56:00Z",
-      "download_url": "",
-      "sha256": "",
-      "size_bytes": 0,
-      "compatible_modes": [
-        "docker"
-      ],
-      "changelog": [
-        "fix(itsm): 问题聚合建单状态 open->draft（TicketStatus 枚举不含 open，修复 API 序列化 500）",
-        "v2.23.61: fix ITSM chain bugs - alert resolve ticket linkage (sync impl + event draft->resolved path), SLA level1 response escalation short-circuit, problem aggregation group by rule_id not alert_id",
-        "v2.23.60: fix Ticket self-ref relationship crash (add remote_side)",
-        "v2.23.59: ITSM P0+P1+P2 - SLA自动升级/问题聚合/审计员权限/SLA策略落库修复",
-        "v2.23.58: fix dashboard hex grid label stats (add offline_count, healthy excludes offline, frontend label uses summary.offline_count)",
-        "v2.23.57: fix incident clear 500 (require_admin import), add POST /alerts/records/clear, fix incident detail page layout (no body.innerHTML overwrite, back button), add clear-all-alerts button on records tab",
-        "v2.23.56: 告警中心体验修复-模板策略命名用metric_label中文名+事件详情页修复(嵌套结构解析+补字段)+告警总数卡片( stats补total_count)+清空全部事件按钮(仅admin,POST /alerts/incidents/clear)",
-        "v2.23.55: 修复资产详情MissingGreenlet500(补selectinload organization)+监控策略列表throttle为NULL导致500(改Optional)",
-        "v2.23.54: 修复v2.23.53的Pydantic类属性无注解导致后端启动失败(改用ClassVar[set[str]])",
-        "v2.23.53: 监控策略应用模板500修复+资产详情跳转统一(六边形/告警详情)+告警描述列固定宽度"
       ]
     }
   ],
