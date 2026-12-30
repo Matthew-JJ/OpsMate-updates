@@ -1,20 +1,20 @@
 {
-  "latest": "2.30.180",
-  "latest_version": "2.30.180",
+  "latest": "2.30.181",
+  "latest_version": "2.30.181",
   "min_compatible": "2.0.0",
   "minimum_version": "2.0.0",
   "release_date": "2026-12-30",
   "changelog": [
+    "chore(release): v2.30.181——版本号递增",
+    "feat(logs): 阶段3——日志告警规则全链路（模型/迁移105/CRUD/评估器/调度/前端规则Tab）",
+    "feat(logs): 阶段2c——前端LogQL真查询＋问AI面板＋后端generate-logql",
+    "feat(logs): 阶段2b——LogQL metric查询三函数执行（rate/count_over_time/absent_over_time+sum by）",
+    "feat(logs): 阶段2a——LogQL子集解析器＋Loki兼容查询API",
+    "feat(logs): 阶段1——日志趋势与Top来源IP聚合接口＋统计Tab接线",
+    "fix(frontend): 放行被 .gitignore logs/ 规则误伤的日志中心页面源码",
+    "feat(frontend): 24日志中心与12监听器管理页搬原型接真后端",
     "chore(release): v2.30.180——版本号递增",
-    "feat(alerts): 规则有效性校验＋抑制覆盖率纳入健康度（迁移104）",
-    "fix(frontend): 规则健康度Tab接真后端——勘误T30误判（接口真实存在）",
-    "fix(frontend): 勘误告警页为真实6Tab并接真＋采集页删两Tab＋Tab字号统一13px",
-    "feat(frontend): 告警页事件/AI 分析接线＋10-采集任务页搬原型",
-    "fix(catalog): div100 迁至 source_scale（T25）＋valid_range 格式定案（T26）",
-    "feat(frontend): 资产来源筛选闭环＋03告警事件页搬原型接真后端",
-    "fix(tests): 根治测试基建 mock 污染与 atexit 噪音（T28）＋feat(snmp): 厂商级枚举值域链路（T17 基本解决）",
-    "feat(assets): 资产来源标记方案A——正字段+单点校验+6入口全赋值",
-    "feat(catalog): 欠账42条清零、基线删除、严格模式与约定门禁化落地"
+    "feat(alerts): 规则有效性校验＋抑制覆盖率纳入健康度（迁移104）"
   ],
   "download": {
     "url": "",
@@ -41,8 +41,30 @@
   "download_base": "https://github.com/Matthew-JJ/OpsMate-updates/releases/download",
   "changelog_url": "https://github.com/Matthew-JJ/OpsMate/releases",
   "update_repo_url": "https://github.com/Matthew-JJ/OpsMate-updates",
-  "notes": "v2.30.180: chore(release): v2.30.180——版本号递增 + feat(alerts): 规则有效性校验＋抑制覆盖率纳入健康度（迁移104） + fix(frontend): 规则健康度Tab接真后端——勘误T30误判（接口真实存在） 等10项更新",
+  "notes": "v2.30.181: chore(release): v2.30.181——版本号递增 + feat(logs): 阶段3——日志告警规则全链路（模型/迁移105/CRUD/评估器/调度/前端规则Tab） + feat(logs): 阶段2c——前端LogQL真查询＋问AI面板＋后端generate-logql 等10项更新",
   "versions": [
+    {
+      "version": "2.30.181",
+      "released_at": "2026-12-30T09:08:14Z",
+      "download_url": "",
+      "sha256": "",
+      "size_bytes": 0,
+      "compatible_modes": [
+        "docker"
+      ],
+      "changelog": [
+        "chore(release): v2.30.181——版本号递增",
+        "feat(logs): 阶段3——日志告警规则全链路（模型/迁移105/CRUD/评估器/调度/前端规则Tab）",
+        "feat(logs): 阶段2c——前端LogQL真查询＋问AI面板＋后端generate-logql",
+        "feat(logs): 阶段2b——LogQL metric查询三函数执行（rate/count_over_time/absent_over_time+sum by）",
+        "feat(logs): 阶段2a——LogQL子集解析器＋Loki兼容查询API",
+        "feat(logs): 阶段1——日志趋势与Top来源IP聚合接口＋统计Tab接线",
+        "fix(frontend): 放行被 .gitignore logs/ 规则误伤的日志中心页面源码",
+        "feat(frontend): 24日志中心与12监听器管理页搬原型接真后端",
+        "chore(release): v2.30.180——版本号递增",
+        "feat(alerts): 规则有效性校验＋抑制覆盖率纳入健康度（迁移104）"
+      ]
+    },
     {
       "version": "2.30.180",
       "released_at": "2026-12-30T04:47:08Z",
@@ -6612,28 +6634,6 @@
         "v2.23.57: fix incident clear 500 (require_admin import), add POST /alerts/records/clear, fix incident detail page layout (no body.innerHTML overwrite, back button), add clear-all-alerts button on records tab",
         "v2.23.56: 告警中心体验修复-模板策略命名用metric_label中文名+事件详情页修复(嵌套结构解析+补字段)+告警总数卡片( stats补total_count)+清空全部事件按钮(仅admin,POST /alerts/incidents/clear)",
         "v2.23.55: 修复资产详情MissingGreenlet500(补selectinload organization)+监控策略列表throttle为NULL导致500(改Optional)"
-      ]
-    },
-    {
-      "version": "2.23.63",
-      "released_at": "2026-09-02T15:53:53Z",
-      "download_url": "",
-      "sha256": "",
-      "size_bytes": 0,
-      "compatible_modes": [
-        "docker"
-      ],
-      "changelog": [
-        "v2.23.63 ITSM 权限与工单体验优化：新增 ticket:read 只读权限点（auditor/viewer/asset_mgr 可查工单），itsm/service_ledger 只读接口改用 ticket:read；工单详情页操作按钮图标/颜色美化与界面中文化；11 个资产详情页监控策略增加'自动创建工单'开关；工单列表操作列按状态扩展；面包屑可跳转",
-        "fix(itsm): 问题聚合建单状态 open->draft（TicketStatus 枚举不含 open，修复 API 序列化 500）",
-        "v2.23.61: fix ITSM chain bugs - alert resolve ticket linkage (sync impl + event draft->resolved path), SLA level1 response escalation short-circuit, problem aggregation group by rule_id not alert_id",
-        "v2.23.60: fix Ticket self-ref relationship crash (add remote_side)",
-        "v2.23.59: ITSM P0+P1+P2 - SLA自动升级/问题聚合/审计员权限/SLA策略落库修复",
-        "v2.23.58: fix dashboard hex grid label stats (add offline_count, healthy excludes offline, frontend label uses summary.offline_count)",
-        "v2.23.57: fix incident clear 500 (require_admin import), add POST /alerts/records/clear, fix incident detail page layout (no body.innerHTML overwrite, back button), add clear-all-alerts button on records tab",
-        "v2.23.56: 告警中心体验修复-模板策略命名用metric_label中文名+事件详情页修复(嵌套结构解析+补字段)+告警总数卡片( stats补total_count)+清空全部事件按钮(仅admin,POST /alerts/incidents/clear)",
-        "v2.23.55: 修复资产详情MissingGreenlet500(补selectinload organization)+监控策略列表throttle为NULL导致500(改Optional)",
-        "v2.23.54: 修复v2.23.53的Pydantic类属性无注解导致后端启动失败(改用ClassVar[set[str]])"
       ]
     }
   ],
