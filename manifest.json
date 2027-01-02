@@ -1,10 +1,11 @@
 {
-  "latest": "2.30.199",
-  "latest_version": "2.30.199",
+  "latest": "2.30.200",
+  "latest_version": "2.30.200",
   "min_compatible": "2.0.0",
   "minimum_version": "2.0.0",
   "release_date": "2027-01-02",
   "changelog": [
+    "fix(build): 日志中心chunk加载失败——干净重建产物（本地构建与生产镜像依赖图不一致）",
     "fix(users): 修复行内注释吞代码的语法错误",
     "fix(users): 用户页接口路径错误404——改/auth/users（auth.py函数式注册）",
     "chore(release): v2.30.198——版本号递增（数据中心/拓扑/自愈/巡检/大屏/用户六页，占位页清零）",
@@ -13,8 +14,7 @@
     "chore(release): v2.30.197——版本号递增（05告警规则链/CMDB/工单三页＋深度比对）",
     "feat(itsm): 工单页搬运——5-Tab接真后端（原型08实证基准）",
     "feat(cmdb): CMDB页搬运——2-Tab接真后端（原型06实证基准）",
-    "feat(chain): 05告警规则链页搬运——3-Tab全量接真后端（原型05实证基准）",
-    "feat(ui): 深度比对第七批——hover状态与告警表格列序对齐原型"
+    "feat(chain): 05告警规则链页搬运——3-Tab全量接真后端（原型05实证基准）"
   ],
   "download": {
     "url": "",
@@ -41,8 +41,30 @@
   "download_base": "https://github.com/Matthew-JJ/OpsMate-updates/releases/download",
   "changelog_url": "https://github.com/Matthew-JJ/OpsMate/releases",
   "update_repo_url": "https://github.com/Matthew-JJ/OpsMate-updates",
-  "notes": "v2.30.199: fix(users): 修复行内注释吞代码的语法错误 + fix(users): 用户页接口路径错误404——改/auth/users（auth.py函数式注册） + chore(release): v2.30.198——版本号递增（数据中心/拓扑/自愈/巡检/大屏/用户六页，占位页清零） 等10项更新",
+  "notes": "v2.30.200: fix(build): 日志中心chunk加载失败——干净重建产物（本地构建与生产镜像依赖图不一致） + fix(users): 修复行内注释吞代码的语法错误 + fix(users): 用户页接口路径错误404——改/auth/users（auth.py函数式注册） 等10项更新",
   "versions": [
+    {
+      "version": "2.30.200",
+      "released_at": "2027-01-02T10:31:04Z",
+      "download_url": "",
+      "sha256": "",
+      "size_bytes": 0,
+      "compatible_modes": [
+        "docker"
+      ],
+      "changelog": [
+        "fix(build): 日志中心chunk加载失败——干净重建产物（本地构建与生产镜像依赖图不一致）",
+        "fix(users): 修复行内注释吞代码的语法错误",
+        "fix(users): 用户页接口路径错误404——改/auth/users（auth.py函数式注册）",
+        "chore(release): v2.30.198——版本号递增（数据中心/拓扑/自愈/巡检/大屏/用户六页，占位页清零）",
+        "feat(pages): 五占位页搬运完成——拓扑/自愈/巡检/大屏/用户（全部占位页清零）",
+        "feat(datacenter): 数据中心页搬运——树形＋U位图接真后端（原型07实证基准）",
+        "chore(release): v2.30.197——版本号递增（05告警规则链/CMDB/工单三页＋深度比对）",
+        "feat(itsm): 工单页搬运——5-Tab接真后端（原型08实证基准）",
+        "feat(cmdb): CMDB页搬运——2-Tab接真后端（原型06实证基准）",
+        "feat(chain): 05告警规则链页搬运——3-Tab全量接真后端（原型05实证基准）"
+      ]
+    },
     {
       "version": "2.30.199",
       "released_at": "2027-01-02T07:25:52Z",
@@ -6612,28 +6634,6 @@
         "v2.23.94: assets.py拆分-asset_policies.py(规则排除+变更检测4端点)双份保留",
         "v2.23.93: alert_evaluator._handle_resolve迁至alert_tracker.py, 562→438行",
         "v2.23.92: assets.py拆分-asset_components.py(部件/层级/父子关联4端点)双份保留"
-      ]
-    },
-    {
-      "version": "2.23.100",
-      "released_at": "2026-09-05T12:08:14Z",
-      "download_url": "",
-      "sha256": "",
-      "size_bytes": 0,
-      "compatible_modes": [
-        "docker"
-      ],
-      "changelog": [
-        "v2.23.100: 架构优化-assets.py拆分8子模块(2032→100行),alert_evaluator拆分(562→438行),Pydantic模型修复,workflow回退tag-only",
-        "v2.23.99: 架构优化大版本发布",
-        "v2.23.98: assets.py重写为聚合路由(2032→100行), _cleanup_asset_relations迁至asset_utils解决循环导入",
-        "v2.23.97: assets.py拆分-asset_crud.py(核心8端点:列表创建CRUD+导出+关系)双份保留",
-        "v2.23.96: assets.py拆分-asset_ai.py(AI资产解读1端点)双份保留",
-        "v2.23.95: assets.py拆分-asset_lifecycle.py(质保+生命周期3端点)双份保留",
-        "v2.23.94: assets.py拆分-asset_policies.py(规则排除+变更检测4端点)双份保留",
-        "v2.23.93: alert_evaluator._handle_resolve迁至alert_tracker.py, 562→438行",
-        "v2.23.92: assets.py拆分-asset_components.py(部件/层级/父子关联4端点)双份保留",
-        "v2.23.91: assets.py拆分-asset_maintenance.py(维护模式2端点)双份保留"
       ]
     }
   ],
